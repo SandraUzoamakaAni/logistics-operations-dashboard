@@ -17,3 +17,10 @@
 * On-time delivery (44.6%) and preventable/equipment-damage costs ($741K in claims) represent major operational improvement levers.
 
 * Preventive and repair maintenance account for the largest share of the $5.7M fleet maintenance spend.
+
+  ## Dashboard Preview
+
+![Executive Overview](executive-overview.JPG)
+![Route & Customer Profitability](route-profitability.JPG)
+![Driver Performance & Safety](driver-safety.JPG)
+![Fleet Utilization & Maintenance](fleet-maintenance.JPG)
